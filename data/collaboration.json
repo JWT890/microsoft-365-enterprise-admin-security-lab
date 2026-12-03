@@ -1,0 +1,32 @@
+{
+  "teams": [
+    { "name": "Finance",    "department": "Finance",    "owner": "anguyen", "visibility": "private",
+      "description": "Finance department workspace",
+      "channels": [
+        { "name": "Accounts Payable",    "description": "Invoices, approvals, vendor payments" },
+        { "name": "Budget and Forecast", "description": "Budgets, forecasts, variance reviews" },
+        { "name": "Month-End Close",     "description": "Close checklist and reconciliations" } ] },
+    { "name": "HR",         "department": "HR",         "owner": "ngarcia", "visibility": "private",
+      "description": "Human Resources workspace (confidential)",
+      "channels": [
+        { "name": "Recruiting",  "description": "Open roles and candidate pipeline" },
+        { "name": "Onboarding",  "description": "New hire checklists and orientation" },
+        { "name": "Policies",    "description": "Handbook and policy updates" } ] },
+    { "name": "IT",         "department": "IT",         "owner": "pshah",   "visibility": "private",
+      "description": "IT operations workspace",
+      "channels": [
+        { "name": "Helpdesk",           "description": "Support requests and known issues" },
+        { "name": "Change Management",  "description": "Planned changes and approvals" },
+        { "name": "Security Alerts",    "description": "Defender alerts and incident coordination" } ] },
+    { "name": "Sales",      "department": "Sales",      "owner": "mlee",    "visibility": "private",
+      "description": "Sales workspace",
+      "channels": [
+        { "name": "Pipeline",  "description": "Deals and forecasting" },
+        { "name": "Customer Support Escalations", "description": "Escalations from the support mailbox" } ] },
+    { "name": "Operations", "department": "Operations", "owner": "omiller", "visibility": "private",
+      "description": "Operations workspace",
+      "channels": [
+        { "name": "Logistics",    "description": "Shipping and inventory" },
+        { "name": "Procurement",  "description": "Purchasing and vendor management" } ] }
+  ]
+}

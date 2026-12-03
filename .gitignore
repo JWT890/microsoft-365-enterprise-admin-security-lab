@@ -1,0 +1,5 @@
+output/
+evidence/incidents/
+evidence/exports/
+*.log
+.env

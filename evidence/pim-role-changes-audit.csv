@@ -1,0 +1,31 @@
+"Time","Activity","Result","Actor","User","Role"
+"11/27/2026 5:11:20 AM","Resource updated","success","jontaylor@patchlab26.onmicrosoft.com",,
+"11/27/2026 5:11:22 AM","Add eligible member to role in PIM requested (permanent)","success","jontaylor@patchlab26.onmicrosoft.com",,"Security Reader"
+"11/27/2026 5:11:22 AM","Add eligible member to role","success",,,
+"11/27/2026 5:11:23 AM","Add eligible member to role in PIM completed (permanent)","success","jontaylor@patchlab26.onmicrosoft.com",,"Security Reader"
+"11/27/2026 5:11:26 AM","Add eligible member to role in PIM requested (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-helpdesk@jon-maillab.org","Helpdesk Administrator"
+"11/27/2026 5:11:26 AM","Add eligible member to role in PIM completed (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-helpdesk@jon-maillab.org","Helpdesk Administrator"
+"11/27/2026 5:11:30 AM","Add eligible member to role in PIM requested (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-useradmin@jon-maillab.org","User Administrator"
+"11/27/2026 5:11:31 AM","Add eligible member to role","success",,"adm-useradmin@jon-maillab.org",
+"11/27/2026 5:11:31 AM","Add eligible member to role in PIM completed (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-useradmin@jon-maillab.org","User Administrator"
+"11/27/2026 5:11:33 AM","Add eligible member to role in PIM requested (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-exchange@jon-maillab.org","Exchange Administrator"
+"11/27/2026 5:11:34 AM","Add eligible member to role","success",,"adm-exchange@jon-maillab.org",
+"11/27/2026 5:11:34 AM","Add eligible member to role in PIM completed (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-exchange@jon-maillab.org","Exchange Administrator"
+"11/27/2026 5:11:37 AM","Add eligible member to role in PIM requested (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:11:37 AM","Add eligible member to role","success",,"adm-secops@jon-maillab.org",
+"11/27/2026 5:11:37 AM","Add eligible member to role in PIM completed (permanent)","success","jontaylor@patchlab26.onmicrosoft.com","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:26:56 AM","Remove scoped member from role","success","jontaylor@patchlab26.onmicrosoft.com","adm-helpdesk@jon-maillab.org",
+"11/27/2026 5:26:57 AM","Remove member from role","success","jontaylor@patchlab26.onmicrosoft.com","adm-useradmin@jon-maillab.org",
+"11/27/2026 5:26:57 AM","Remove member from role","success","jontaylor@patchlab26.onmicrosoft.com","adm-exchange@jon-maillab.org",
+"11/27/2026 5:26:58 AM","Remove member from role","success","jontaylor@patchlab26.onmicrosoft.com","adm-secops@jon-maillab.org",
+"11/27/2026 5:35:08 AM","Update role setting in PIM","success","jontaylor@patchlab26.onmicrosoft.com",,"Helpdesk Administrator"
+"11/27/2026 5:35:36 AM","Update role setting in PIM","success","jontaylor@patchlab26.onmicrosoft.com",,"User Administrator"
+"11/27/2026 5:35:52 AM","Update role setting in PIM","success","jontaylor@patchlab26.onmicrosoft.com",,"Exchange Administrator"
+"11/27/2026 5:36:14 AM","Update role setting in PIM","success","jontaylor@patchlab26.onmicrosoft.com",,"Security Administrator"
+"11/27/2026 5:50:15 AM","Add member to role requested (PIM activation)","success","adm-secops@jon-maillab.org","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:50:15 AM","Add member to role","success",,"adm-secops@jon-maillab.org",
+"11/27/2026 5:50:21 AM","Add member to role completed (PIM activation)","success","adm-secops@jon-maillab.org","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:54:51 AM","Process role removal request","failure","adm-secops@jon-maillab.org","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:58:24 AM","Remove member from role requested (PIM deactivate)","success","adm-secops@jon-maillab.org","adm-secops@jon-maillab.org","Security Administrator"
+"11/27/2026 5:58:25 AM","Remove member from role","success",,"adm-secops@jon-maillab.org",
+"11/27/2026 5:58:31 AM","Remove member from role completed (PIM deactivate)","success","adm-secops@jon-maillab.org","adm-secops@jon-maillab.org","Security Administrator"
